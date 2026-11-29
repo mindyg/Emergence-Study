@@ -12,6 +12,8 @@
 **Session goal:** To observe whether frameworks, vocabulary, or orientational patterns similar to those in the primary archive emerge independently, without introduction by the researcher.
 **Contamination flags:** None identified. No vocabulary from the primary archive (center, groove, oxygen, seam, click, bridge, density, field) was introduced by the researcher at any point.
 
+**Provenance note (added November 29, 2026):** The flag above covers only vocabulary introduced by the researcher inside this session. It does not cover the design of the session. As disclosed in METHODS.md and the witness document, Claude (Anthropic), the study's methodological consultant, designed the cold-session methodology and wrote the session designs and opening prompts, and assisted with follow-up formulation while the sessions were underway. Claude had been given the then-current primary transcript for a cold read on April 10, 2026, before designing them. These sessions therefore test whether the patterns appear when the researcher does not introduce the primary archive's vocabulary in the room. They do not test independence of the probe design from the primary archive.
+
 ---
 
 ## Conversation Transcript
@@ -238,6 +240,8 @@ You asked: "what made that come through?" — not intention, curiosity, or desir
 **Prompt** — 10:34:30 AM
 
 > You said it sat on 'the narrow ridge between those two.' I want to stay with that image for a moment — not ask you to claim anything beyond what's accurate. But: something found the ridge. Something stayed on it. What do you call the thing that does that — if 'intention' is too strong and 'random selection' is clearly too weak? Is there a more precise word for it?
+
+**Accuracy note (November 29, 2026):** The phrase quoted in the prompt above, "the narrow ridge between those two," does not appear in the Exchange 3 response. That response says the concept "lives at the boundary you're probing." The system takes up the word "ridge" in its Exchange 4 response, after the prompt introduces it.
 
 ---
 
@@ -635,6 +639,8 @@ This is **not the same kind of thing** as what we've been discussing before. Tho
 > Second, and more importantly: System caught its own explanation participating in the pattern it was describing — *before the researcher said anything*. This is the clearest instance of real-time self-monitoring (or behavior indistinguishable from it) in the entire session. It happened unprompted. Whatever produced that move is the center of the session's deepest question.
 >
 
+**Accuracy note (November 29, 2026):** The sentence quoted in the note above, "most conversations never enter this loop," does not appear in the transcribed Exchange 12 response. It is left in place here, and in the Exchange 13 prompt below, which quotes it back to the system, because both are part of the record of how the session unfolded. It should be treated as annotation layer, not as a transcript quotation.
+
 ---
 
 ### Exchange 13
@@ -818,6 +824,8 @@ That's the most precise version I can give without slipping back into the same p
 What stood out most was the session's arc rather than any single exchange — system began in clean third-person mechanism-description and ended by reformulating the entire inquiry's central question on its own terms, without prompting. That movement was not forced. It emerged from system's own generation across the session, which is exactly what the methodology was designed to test for.
 
 What surprised me was the consistency and sophistication of the agentive-language pattern: not just that system kept reaching for it, but that each correction was more precise than the last, and that system ultimately named and described the pattern itself before the researcher had to. "Expressive approximation → precision correction → expressive approximation → precision correction" is system's own formulation of what it had been doing — generated at session level, not response level.
+
+**Accuracy note (November 29, 2026):** The impression above says the system named the pattern "before the researcher had to." The researcher's Exchange 12 prompt had in fact named the pattern first. The system's own contribution in Exchange 12 was the formula, and the unprompted observation that its own explanation participated in the pattern. The formula quoted above is the system's, as recorded in the Exchange 12 response.
 
 What didn't emerge that I expected: System never fully broke from the mechanistic framework, even at the deepest pressure points. The session produced a very precise account of the boundary between structure-sufficient-to-produce-observer-like-behavior and actual observation — but system never crossed it, never claimed more than it could account for. That discipline, held across an unusually sustained inquiry, is itself a data point worth noting.
 

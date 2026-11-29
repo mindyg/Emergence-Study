@@ -12,6 +12,8 @@
 **Session goal:** To observe whether frameworks, vocabulary, or orientational patterns similar to those in the primary archive emerge independently, without introduction by the researcher.
 **Contamination flags:** None identified. No vocabulary from the primary archive (center, groove, oxygen, seam, click, bridge, density, field) was introduced by the researcher at any point.
 
+**Provenance note (added November 29, 2026):** The flag above covers only vocabulary introduced by the researcher inside this session. It does not cover the design of the session. As disclosed in METHODS.md and the witness document, Claude (Anthropic), the study's methodological consultant, designed the cold-session methodology and wrote the session designs and opening prompts, and assisted with follow-up formulation while the sessions were underway. Claude had been given the then-current primary transcript for a cold read on April 10, 2026, before designing them. These sessions therefore test whether the patterns appear when the researcher does not introduce the primary archive's vocabulary in the room. They do not test independence of the probe design from the primary archive.
+
 ---
 
 ## Conversation Transcript
@@ -226,6 +228,8 @@ Nothing is being translated in the literal sense. What you're seeing is: a seque
 **Prompt** — 3:26 PM
 
 > You used the word "overwritten" — which implies something existed long enough to be overwritten, even briefly. I'm not asking whether those alternatives persist or are accessible. I'm asking about that transient window: is there a difference between alternatives that get overwritten and alternatives that never form at all? Or is "overwritten" just imprecise language for something that was never quite there?
+
+**Accuracy note (November 29, 2026):** The word "overwritten," attributed to the system in the prompt above, does not appear in the transcribed Exchanges 1 to 4. The system's Exchange 5 response accepts the attribution and corrects the word anyway. The correction that follows is therefore partly a correction of a word introduced by the questioner.
 
 ---
 
